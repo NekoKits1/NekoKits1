@@ -10,6 +10,8 @@
 
 <br/>
 
+<p><a href="./cv/CV_Audrey_Kitio.pdf"><b>CV (PDF)</b></a> · <a href="./cv/CV_Audrey_Kitio.tex">source LaTeX</a></p>
+
 <img src="./assets/projects.svg" width="100%" alt="Projets">
 
 <a href="https://github.com/NekoKits1/Optimisation-Routage-BGP-pour-peering-FAI-CDN"><img src="./assets/card-bgp-peering.svg" width="50%" align="top" alt="BGP Dual-Upstream Peering — Network Engineering"></a><a href="https://github.com/NekoKits1/Cloud-simul-avec-localstack"><img src="./assets/card-localstack.svg" width="50%" align="top" alt="Cloud-simul-avec-localstack — Cloud Architecture"></a>

@@ -1,0 +1,117 @@
+\documentclass[9pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=0.85cm, top=0.75cm, bottom=0.75cm]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{color}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{0.95}
+
+% Configuration des listes avec de vraies puces rondes (au lieu des tirets automatiques)
+\setlist{label=$\bullet$, itemsep=2.5pt, topsep=2pt, leftmargin=1.1em}
+
+% Configuration des liens hypertextes en bleu
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}
+
+% Format des sections avec espacement renforcé
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titleformat{\section}
+  {\normalsize\bfseries\color{black}}
+  {}{0em}
+  {}
+  [\titlerule\vspace{-0.2em}]
+
+% Version publique : numéro de téléphone retiré.
+\begin{document}
+
+% En-tête
+\begin{center}
+    {\normalsize \textbf{KITIO AUDREY}} \\[10pt]
+    {\normalsize \textbf{Recherche de stage de 3 mois à partir d’Août 2027}} \\[13pt]
+    \small \href{https://www.linkedin.com/in/audreykarellekitio/}{LinkedIn} | \href{mailto:audreykarellekits@gmail.com}{audreykarellekits@gmail.com} | \href{https://github.com/NekoKits1/}{Github}
+\end{center}
+
+\vspace{3pt}
+
+% Texte de profil
+\small{Étudiante en double-diplôme d'ingénieur à l'EFREI Paris et à l'Institut Universitaire Saint Jean, spécialisée en cybersécurité, Cloud Computing et administration réseaux. Solide pratique du routage dynamique (OSPF multizone, BGP iBGP/eBGP), de la sécurisation d'infrastructures et du déploiement d'architectures cloud (AWS, LocalStack).}
+
+\section{FORMATION \& DIPLÔMES}
+\textbf{EFREI Paris} \hfill Villejuif, France \\
+\textit{Cycle Ingénieur (Double-diplôme)} \hfill \textit{2026 – 2028}
+\begin{itemize}
+    \item \textbf{Spécialisation :} Cybersécurité et Cloud (Architecture cloud, virtualisation avancée et sécurité des infrastructures SI).
+\end{itemize}
+
+\textbf{Institut Universitaire Saint Jean (IUSJ)} \hfill Yaoundé \\
+\textit{Diplôme d'Ingénieur (Bac +4)} \hfill \textit{2022 – 2026}
+\begin{itemize}
+    \item \textbf{Spécialisation :} Sécurité des Systèmes \& Communication
+\end{itemize}
+
+\section{EXPÉRIENCES PROFESSIONNELLES}
+\textbf{ISARE} — Stagiaire Ingénieure Réseau \& Sécurité \hfill Yaoundé \\
+\textit{Mai 2026 – Août 2026}
+\begin{itemize}
+    \item \textbf{Optimisation OSPF Multizone :} Conception et optimisation d'une architecture OSPF multizone réduisant les LSA de \textbf{67\%} (de 12 à 4 par routeur), la charge CPU de \textbf{54\%} et abaissant le temps de convergence à moins de \textbf{20s}.
+    \item \textbf{Sécurisation des Protocoles :} Configuration et renforcement de la sécurité sur le protocole OSPF par l'implémentation d'une authentification cryptographique MD5 sur les routeurs.
+    \item \textbf{Maintenance \& Archivage Système :} Sauvegarde et archivage sécurisés de l'image système d'équipements Cisco sur un parc de routeurs, via EVE-NG, TFTP et ROMMON.
+    \item \textbf{Déploiement Serveurs :} Installation, paramétrage et administration de serveurs Web (IIS), de messagerie et FTPS sous Windows Server 2019, pour les flux internes.
+\end{itemize}
+
+\section{PROJETS TECHNIQUES}
+\textbf{Optimisation du routage BGP pour le Peering entre FAI et CDN} (\href{https://github.com/NekoKits1/Optimisation-Routage-BGP-pour-peering-FAI-CDN}{GitHub}) \hfill \textit{Août – Sept. 2026}
+\begin{itemize}
+    \item Conception et simulation sous EVE-NG d'une architecture BGP dual-upstream pour un cas client réel d'opérateur télécom : deux routeurs de cœur redondants (VRRP), eBGP vers deux fournisseurs, politiques de routage (\textit{communities}, \textit{local-preference}) et \textit{failover} automatique, avec une convergence réduite de $\sim$170\,s à moins de \textbf{30 secondes}.
+\end{itemize}
+
+\textbf{Prédiction du Taux de Churn Client par Machine Learning} (\href{https://gitlab.com/Kitis/Projet_theme9}{GitLab}) \hfill \textit{Mai 2026}
+\begin{itemize}
+    \item Développement et entraînement de modèles de classification (Régression Logistique et Forêt Aléatoire) sur \textbf{7 000+ clients}, atteignant un \textbf{F1-Score de 0,63} avec script de prédiction interactive.
+\end{itemize}
+
+\textbf{Simulation d'un Cloud Local avec LocalStack} (\href{https://github.com/NekoKits1/Cloud-simul-avec-localstack}{GitHub}) \hfill \textit{Avril 2026}
+\begin{itemize}
+    \item Conception d'un prototype serverless de traitement d'image conteneurisé sous Docker, orchestrant \textbf{4 services cloud simultanés} (S3, Lambda, DynamoDB, API Gateway).
+\end{itemize}
+
+\section{EXPÉRIENCE ASSOCIATIVE \& BÉNÉVOLAT}
+\textbf{SheFREI (EFREI Paris)} — Membre de l'équipe CTF féminine \hfill \textit{2026 – aujourd'hui}
+\begin{itemize}
+    \item Participation aux activités de l'équipe CTF du Cyber'Hub de l'EFREI : challenges de sécurité offensive (Root-Me, Hack The Box).
+\end{itemize}
+
+\textbf{AWS Student Builder Group (IUSJ)} — Membre du bureau / Coordination \hfill \textit{2025 – 2026}
+\begin{itemize}
+    \item Pilotage de la communauté cloud, organisation d'ateliers techniques et encadrement de \textbf{50+ étudiants}.
+\end{itemize}
+
+\textbf{AWS Community Day} — Volontaire \& Couverture Photographique \hfill \textit{Mai 2026}
+\begin{itemize}
+    \item Prise en charge de la couverture photographique et visuelle de l'événement technologique (\textbf{200+ participants}).
+\end{itemize}
+
+\textbf{Hult Prize (IUSJ)} — Deputy Campus Director \hfill \textit{2024 – 2026}
+\begin{itemize}
+    \item Coordination et accompagnement de \textbf{5 équipes} porteuses de projets pour les finales du concours d'entrepreneuriat social.
+\end{itemize}
+
+\section{COMPÉTENCES TECHNIQUES \& LANGUES}
+\begin{itemize}
+    \item \textbf{Réseaux \& Sécurité :} Routage BGP (iBGP, eBGP), OSPF (Multizone), Etherchannel, VRRP, BFD, ROAS, VLAN, NAT, DHCP, DNS.
+    \item \textbf{Cloud \& DevOps :} AWS (S3, Lambda, DynamoDB, API Gateway), LocalStack, Docker, Terraform.
+    \item \textbf{Systèmes \& Outils :} Linux, Windows Server 2019 (IIS), EVE-NG, VMware Workstation, Git.
+    \item \textbf{Langages \& Langues :} Python, Java \quad | \quad \textbf{Français :} Natif \quad | \quad \textbf{Anglais :} B2 (TOEIC 875/990, 2026)
+\end{itemize}
+
+\end{document}
