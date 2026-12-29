@@ -5,16 +5,16 @@
   "stars": 3,
   "forks": 1,
   "followers": 5,
-  "commits_year": 183,
-  "commits_all": 184,
-  "prs": 37,
-  "prs_merged": 34,
-  "streak_current": 0,
+  "commits_year": 189,
+  "commits_all": 190,
+  "prs": 39,
+  "prs_merged": 36,
+  "streak_current": 1,
   "streak_longest": 8,
   "hackathon_wins": 2,
   "languages": {
     "C": 574964,
-    "Python": 328491,
+    "Python": 336409,
     "JavaScript": 201848,
     "CSS": 180812,
     "Vue": 178442,
@@ -37,7 +37,8 @@
     "travel-agency-app": 0,
     "graph-scheduling-project": 0,
     "CYBN-2026": 0,
-    "my_first_chatbot": 0
+    "my_first_chatbot": 0,
+    "tweet_analysis": 0
   },
   "dev": {
     "articles": 46,
@@ -46,6 +47,6 @@
     "views": 111846,
     "followers": 13863
   },
-  "contributions_year": 278,
-  "contributions_all": 281
+  "contributions_year": 306,
+  "contributions_all": 309
 }
