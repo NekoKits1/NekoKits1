@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-31",
-  "year": 2026,
+  "updated": "2027-01-01",
+  "year": 2027,
   "created_at": "2023-10-17T00:23:22Z",
   "stars": 3,
   "forks": 1,
   "followers": 5,
-  "commits_year": 189,
-  "commits_all": 190,
-  "prs": 39,
+  "commits_year": 6,
+  "commits_all": 196,
+  "prs": 40,
   "prs_merged": 36,
-  "streak_current": 1,
+  "streak_current": 2,
   "streak_longest": 8,
   "hackathon_wins": 2,
   "languages": {
     "C": 574964,
-    "Python": 336409,
+    "Python": 356030,
     "JavaScript": 201848,
     "CSS": 180812,
     "Vue": 178442,
@@ -22,6 +22,7 @@
     "Shell": 63574,
     "Dockerfile": 23702,
     "PHP": 22086,
+    "Jupyter Notebook": 19702,
     "PowerShell": 11943,
     "Lua": 9876,
     "Roff": 9338,
@@ -47,6 +48,6 @@
     "views": 111846,
     "followers": 13863
   },
-  "contributions_year": 307,
-  "contributions_all": 310
+  "contributions_year": 9,
+  "contributions_all": 319
 }
